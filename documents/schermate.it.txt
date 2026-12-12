@@ -1,11 +1,11 @@
-﻿Catalogo e modello 3D
+﻿Cataloghi, asset e versioni con anteprima 3D interattiva e uso di CPU, RAM, GPU e VRAM.
 
-Coda di lavoro
+Raddrizza il modello: ruotalo con il mouse, leggi gli angoli e confronta l’anteprima.
 
-Motori e connessioni
+Base piatta automatica: in rosso le parti da tagliare, in giallo quelle da spianare.
 
-Filtri e correzioni
+Versioni di ogni asset: scarica, modifica in Blender o elimina più versioni insieme.
 
-Correzione dei colori
+Coda di lavoro con riepilogo per stato, durata stimata e riavvio dei lavori interrotti.
 
-Guida e percorsi
+Workflow descritti per caso d’uso, da esportare singolarmente o tutti insieme.
